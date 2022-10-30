@@ -46,6 +46,7 @@ body {
     font-size: 63px;
     font-family: 'Ubuntu Mono', monospace;
     
+    
 }
 
 .about__me {
@@ -108,4 +109,19 @@ p {
 .icon {
     max-height: 18px;
     max-width: 18px;
+}
+@media only screen and (orientation: Portrait){
+    .main__container {
+    
+        
+        width: 80%;
+    }
+    .name {
+        font-size: 45px;
+    }
+    .pfp {
+        width: 128px;
+        margin-bottom: 6%;
+    }
+    
 }
