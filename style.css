@@ -1,5 +1,6 @@
 body {
-    background-color: rgb(94, 87, 87);
+    /* background-color: rgb(94, 87, 87); */
+    background-color: rgb(31, 31, 31);
     color: rgb(167, 167, 167);
     font-size: x-large;
     font-family: 'Roboto Mono', monospace;
@@ -10,6 +11,9 @@ body {
     justify-content: center;
     display: flex;
     margin-top: 8%;
+    margin-bottom: 12%;
+    width: auto;
+    height: auto;
     
 }
 .pfp {
@@ -19,46 +23,60 @@ body {
     border-radius: 23px 5px 23px 5px;
     transform: scale(2.1,2.1);
     max-height: 168px;
-    max-width: 168px;
+    max-width: 164px;
 }
 
 .name__container {
     margin-top: 4%;
-    align-items: center;
     justify-content: center;
     display: flex;
     color: rgb(17, 17, 17);
-    background: -webkit-linear-gradient(rgb(41, 41, 41), rgb(60, 68, 60));
+    background: -webkit-linear-gradient(rgb(83, 83, 83), rgb(126, 126, 126));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+    max-width: 922px;
+    margin: auto;
+    width: calc(100%-20px);
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -74%);
     
 }
-.main__content {
-    margin-left: 2%;
-}
+
 
 .name {
-    background-image: linear-gradient(270% , #242424 53%, #313131 5%);
+    background-image: linear-gradient(270% , #696969 53%, #868383 5%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     font-size: 63px;
-    font-family: 'Ubuntu Mono', monospace;
-    
     
 }
 
-.about__me {
+#main__align {
+    margin: auto;
+    margin-top: 13.2%;
     display: flex;
-    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 922px;
+    width: calc(100%-20px);
+    
+}
+.card__box {
+    /* background-color: rgba(0, 0, 0, 0.5); */
+    background-color: rgb(43, 42, 42);
+    height: 260px;
+    width: 400px;
+    
+    border: 2px solid rgb(78, 78, 78);
+    border-radius: 10px;
     
 }
 
-.pc__specs {
-    margin-top: 2%;
-    display: flex;
-    justify-content: center;
+.main__content {
+    padding: 7px;
 }
 
 .main__container {
@@ -68,10 +86,9 @@ body {
     border-radius: 20px;
     
     width: 35%;
+    
 }
-.main__content {
-    margin-left: 2%;
-}
+
 h2 {
     display: flex;
     justify-content: center;
@@ -81,8 +98,8 @@ h2 {
 }
 
 p {
-    font-size: 22px;
-    line-height: 1;
+    font-size: 80%;
+    
 
 }
 .link {
@@ -92,11 +109,6 @@ p {
     color: rgb(124, 124, 124);
 }
 
-.links {
-    margin-top: 2%;
-    display: flex;
-    justify-content: center;
-}
 .games {
     margin-top: 2%;
     margin-left: 5px;
@@ -109,6 +121,7 @@ p {
 .icon {
     max-height: 18px;
     max-width: 18px;
+    padding-left: 5px;
 }
 @media only screen and (orientation: Portrait){
     .main__container {
